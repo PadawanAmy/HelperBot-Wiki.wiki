@@ -190,7 +190,7 @@ ExampleEmbed:
   Embed:
     Fields:
       Field1:
-        Name: "Field 1"
+        Name: "Field Title"
         Text: "This is the first fields text."
   Triggers:
   - "Embed Test"
@@ -205,7 +205,7 @@ ExampleEmbed:
   Embed:
     Fields:
       Field1:
-        Name: "Field 1"
+        Name: "Field Title"
         Text: "This is the first fields text."
         Inline: true
   Triggers:
@@ -233,15 +233,15 @@ ExampleEmbed:
       Url:  "https://padawanamy.com/"
     Fields:
       Field1:
-        Name: "Field 1"
+        Name: "Field Title"
         Text: "This is the first field"
         Inline: false
       Field2:
-        Name: "Field 2"
+        Name: "Another Field"
         Text: "This is the 2nd field"
         Inline: true
       Field3:
-        Name: "Field 3"
+        Name: "And yet another field"
         Text: "This is the 3rd field"
         Inline: true
   Triggers:
