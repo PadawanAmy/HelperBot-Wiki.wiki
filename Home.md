@@ -2,7 +2,7 @@ Welcome to the HelperBot wiki!
 
 # Support
 If you find any issues with the bot please use the Issues tab.
-If you need help using the bot please join my Discord https://discord.gg/2t6N9GwrHy
+If you need help using the bot please join my Discord https://discord.gg/uXMbEJ5vkt
 
 # Installation
 HelperBot uses the Disnake library for Python.
